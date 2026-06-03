@@ -11,8 +11,8 @@ class _TelaLoginState extends State<TelaLogin> {
   Color corCampo = Colors.blue.shade50;
 
   bool emailValido(String email) {
-    final regra = RegExp(r'^[^@]+@[^@]+\.[^@]+');
-    return regra.hasMatch(email);
+    final regex = RegExp(r'^[^@]+@[^@]+\.[^@]+');
+    return regex.hasMatch(email);
   }
 
   @override
